@@ -6,9 +6,9 @@ For the broader classification of Mansi and a comparison of classification syste
 
 ## Identification
 
-| System | Identifier |
+| Source | Identifier |
 | --- | --- |
-| [Russian classification](https://ouipiir.ru/node/290) | Western dialect group |
+| [Ob-Ugric Institute](https://ouipiir.ru/node/290) | Western dialect group |
 | ISO 639-3 | — |
 | [Glottolog](https://glottolog.org/resource/languoid/id/west2976) | `west2976` — West Mansi, Dialect |
 | [Glottolog parent](https://glottolog.org/resource/languoid/id/cent2322) | `cent2322` — Central Mansi, Spoken L1 Language |

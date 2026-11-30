@@ -6,7 +6,7 @@ For the broader classification of Mansi and a comparison of classification syste
 
 ## Identification
 
-| System | Identifier |
+| Source | Identifier |
 | --- | --- |
 | [Ob-Ugric Institute](https://ouipiir.ru/node/290) | Northern dialect group |
 | [ISO 639-3](https://iso639-3.sil.org/code/mns) | `mns` |
@@ -230,7 +230,7 @@ Northern Mansi
 
 ### Arts, Crafts, and Cultural Figures
 
-- [A Master from Lombovozh: A Catalogue-Album: A Catalogue-Album](https://ouipiir.ru/content/%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80-%D0%B8%D0%B7-%D0%BB%D0%BE%D0%BC%D0%B1%D0%BE%D0%B2%D0%BE%D0%B6%D0%B0) (*Мастер из Ломбовожа. Каталог-альбом*), сост. Т. В. Вадичупова, 2000
+- [A Master from Lombovozh: A Catalogue-Album](https://ouipiir.ru/content/%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80-%D0%B8%D0%B7-%D0%BB%D0%BE%D0%BC%D0%B1%D0%BE%D0%B2%D0%BE%D0%B6%D0%B0) (*Мастер из Ломбовожа. Каталог-альбом*), сост. Т. В. Вадичупова, 2000
 
 ### Biographical and Cultural Materials
 

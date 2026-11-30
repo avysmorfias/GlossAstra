@@ -6,9 +6,9 @@ For the broader classification of Mansi and a comparison of classification syste
 
 ## Identification
 
-| System | Identifier |
+| Source | Identifier |
 | --- | --- |
-| [Russian classification](https://ouipiir.ru/node/290) | Eastern dialect group / Konda |
+| [Ob-Ugric Institute](https://ouipiir.ru/node/290) | Eastern dialect group / Konda |
 | ISO 639-3 | — |
 | [Glottolog](https://glottolog.org/resource/languoid/id/east2879) | `east2879` — East Mansi, Dialect |
 | [Glottolog parent](https://glottolog.org/resource/languoid/id/cent2322) | `cent2322` — Central Mansi, Spoken L1 Language |

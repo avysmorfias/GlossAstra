@@ -6,7 +6,7 @@ For the broader classification of Mansi and a comparison of classification syste
 
 ## Identification
 
-| System | Identifier |
+| Source | Identifier |
 | --- | --- |
 | [Ob-Ugric Institute](https://ouipiir.ru/node/290) | Southern dialect group / Tavda |
 | ISO 639-3 | — |
