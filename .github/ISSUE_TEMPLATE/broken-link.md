@@ -12,7 +12,7 @@ about: Report a link that no longer works or points to the wrong resource
 
 **URL:**
 
-**Page where the link appears:**
+**GlossAstra page where the link appears:**
 
 ## Problem
 

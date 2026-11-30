@@ -1,26 +1,17 @@
 ## What does this change do?
 
-<!-- Briefly describe what you added, corrected, removed, or reorganized. -->
+<!-- Briefly describe what you added, corrected, or updated. -->
 
-## Affected pages
+## Resources (if applicable)
 
-<!-- List the language or other repository pages affected by this change. -->
+<!-- List the resources you added or changed, if any. -->
 
-## Resources
+## Sources (if applicable)
 
-<!-- If you added or changed resources, list them here. -->
-
-## Sources
-
-<!-- Add the reliable or original sources used to verify the changes. -->
+<!-- Add sources used to verify factual changes or resources. -->
 
 ## Checklist
 
-* [ ] I checked that the information or resource is not already listed.
-* [ ] I checked the relevant links.
-* [ ] I checked spelling and Markdown formatting.
-* [ ] I used reliable sources where factual information was added or changed.
-* [ ] I identified the relevant source when classification systems differ.
-* [ ] I did not knowingly add misleading, duplicate, or promotional-only content.
-* [ ] I did not upload third-party copyrighted material without permission.
-* [ ] I followed the [contribution guidelines](../../CONTRIBUTING.md).
+- [ ] For new entries, I checked that they are not already listed.
+- [ ] I checked the links I added or changed.
+- [ ] I checked spelling and Markdown formatting.

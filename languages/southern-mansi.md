@@ -1,6 +1,6 @@
 # Southern Mansi
 
-> Southern Mansi is the southern (Tavda) dialect group of Mansi in the four-part Russian classification.
+> In the four-group dialect classification presented in the Ob-Ugric Institute's 2024 materials, Southern Mansi is the southern (Tavda) dialect group.
 
 For the broader classification of Mansi and a comparison of classification systems, see [Mansi](mansi.md).
 
@@ -35,10 +35,8 @@ Southern Mansi
 
 ## Notes
 
-Glottolog treats Southern Mansi as a separate Spoken L1 Language with the Glottocode `sout3253` and currently marks it as extinct.
+The variety is commonly known as Tavda Mansi, reflecting its traditional distribution along the Tavda River. The Atlas of Indigenous Peoples reports that the last Tavda Mansi speakers died in the 1960s.
 
-The Southern Mansi variety is generally referred to as **Tavda Mansi** because of its traditional distribution along the Tavda River. The Tavda variety became extinct in the 20th century.
+Glottolog's Southern Mansi entry currently displays the AES status Extinct. However, the accompanying Endangerment comment refers to Western Mansi (ELP ID 8549) and quotes its status as Dormant (possibly extinct). The same Glottolog entry links to the Western Mansi ELP record rather than to a separate Southern Mansi entry.
 
-Glottolog's Southern Mansi entry currently links to the Endangered Languages Project's Western Mansi entry rather than to a separate Southern Mansi entry. No ELP identifier is therefore assigned here.
-
-The broader comparison of classification systems is provided on the main Mansi page.
+This appears to be a cross-reference or metadata issue. The Endangerment comment should therefore not be treated as independent evidence for the vitality status of Southern Mansi.

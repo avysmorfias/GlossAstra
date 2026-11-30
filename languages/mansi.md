@@ -1,8 +1,9 @@
 # Mansi
 
-> Mansi belongs to the Ob-Ugric branch of the Uralic language family. Its internal classification differs between linguistic traditions and language catalogues.
+> Mansi belongs to the Ob-Ugric branch of the Uralic language family. Its internal classification differs across linguistic sources and classification systems.
 
-**Variety pages:**  
+**Variety pages:**
+
 [Northern Mansi](northern-mansi.md) · [Eastern Mansi](eastern-mansi.md) · [Western Mansi](western-mansi.md) · [Southern Mansi](southern-mansi.md)
 
 The four pages above are GlossAstra's organizational pages for resource discovery. They do not imply that all four groups have the same classification level in external sources.
@@ -14,7 +15,7 @@ The four pages above are GlossAstra's organizational pages for resource discover
 |---|---|
 |**Ob-Ugric Institute, 2024**|4 dialect groups: Northern, Eastern, Western, Southern|
 |**Atlas of Indigenous Peoples**|Northern Mansi, Middle Mansi, and Southern Mansi; Eastern and Western Mansi are described as dialect groups within Middle Mansi|
-|**Glottolog 5.3**|3 Spoken L1 Languages: Northern Mansi, Central Mansi, Southern Mansi; Central Mansi contains West Mansi and East Mansi dialects|
+|**Glottolog**|3 Spoken L1 Languages: Northern Mansi, Central Mansi, Southern Mansi; Central Mansi contains West Mansi and East Mansi dialects|
 |**Endangered Languages Project**|3 relevant language entries: Northern Mansi, Eastern Mansi, Western Mansi|
 
 These systems use different classification levels, so the same variety may be called a language, dialect group, dialect, or subdialect depending on the source.
@@ -56,7 +57,7 @@ Mansi
 ---
 ## 2. Atlas of Indigenous Peoples
 
-The Atlas describes the older four-part division, but its current description places Eastern and Western Mansi together as **Middle Mansi**.
+The Atlas describes the earlier four-part division but also reports a tendency to group Eastern and Western Mansi together under **Middle Mansi**, while retaining separate Eastern and Western dialect groups within it.
 
 ```text
 Mansi
@@ -85,10 +86,8 @@ Mansi
 
 **Source:** [Atlas of Indigenous Peoples of the North, Siberia and the Far East — Mansi language](https://atlaskmns.ru/page/ru/lang_mansi_all.html)
 
-The Atlas states that Eastern and Western Mansi have recently been united into a single Middle Mansi language, while retaining Eastern and Western dialect groups within it.
-
 ---
-## 3. Glottolog 5.3
+## 3. Glottolog
 
 Glottolog uses a different hierarchy. `Northern Mansi`, `Central Mansi`, and `Southern Mansi` are **Spoken L1 Languages**. `West Mansi` and `East Mansi` are **Dialects** within Central Mansi.
 
@@ -150,7 +149,9 @@ Mansic — Family
 |[Pelym](https://glottolog.org/resource/languoid/id/pely1234)|`pely1234`|
 |[South Vagil](https://glottolog.org/resource/languoid/id/sout3366)|`sout3366`|
 
-**Source:** [Glottolog 5.3 — Mansic](https://glottolog.org/resource/languoid/id/mans1269)
+**Source:** [Glottolog — Mansic](https://glottolog.org/resource/languoid/id/mans1269)
+
+The linked Glottolog records may display different release versions. The classification above follows the individual entries cited in the tables.
 
 ---
 ## 4. Endangered Languages Project
@@ -187,11 +188,11 @@ The ELP records linked above do not include a separate Southern Mansi entry.
 ---
 ## Cross-reference
 
-|GlossAstra page|Russian model|Atlas|Glottolog|ISO 639-3|ELP|
-|---|---|---|---|---|---|
-|[Northern Mansi](northern-mansi.md)|Northern group|Northern Mansi|`mans1258`|`mns`|`8529`|
-|[Eastern Mansi](eastern-mansi.md)|Eastern group / Konda|Middle Mansi → Eastern group|`east2879` → `cent2322`|—|`8530`|
-|[Western Mansi](western-mansi.md)|Western group|Middle Mansi → Western group|`west2976` → `cent2322`|—|`8549`|
-|[Southern Mansi](southern-mansi.md)|Southern / Tavda group|Southern Mansi|`sout3253`|—|—|
+| GlossAstra page | Ob-Ugric Institute (2024) | Atlas | Glottolog | ISO 639-3 | ELP |
+| --- | --- | --- | --- | --- | --- |
+| [Northern Mansi](northern-mansi.md) | Northern group | Northern Mansi | `mans1258` | `mns` | `8529` |
+| [Eastern Mansi](eastern-mansi.md) | Eastern group / Konda | Middle Mansi → Eastern group | `east2879` → `cent2322` | — | `8530` |
+| [Western Mansi](western-mansi.md) | Western group | Middle Mansi → Western group | `west2976` → `cent2322` | — | `8549` |
+| [Southern Mansi](southern-mansi.md) | Southern group / Tavda | Southern Mansi | `sout3253` | — | — |
 
-`mns` is the ISO 639-3 code associated by Glottolog with Northern Mansi.
+The ISO 639-3 code `mns` is listed under the name Mansi. Glottolog associates this code with its Northern Mansi entry; it is not a separate ISO code named Northern Mansi.

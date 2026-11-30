@@ -1,6 +1,6 @@
 # Eastern Mansi
 
-> Eastern Mansi is the eastern (Konda) dialect group of Mansi.
+> In the four-group dialect classification presented in the Ob-Ugric Institute's 2024 materials, Eastern Mansi is the eastern (Konda) dialect group.
 
 For the broader classification of Mansi and a comparison of classification systems, see [Mansi](mansi.md).
 
@@ -52,10 +52,12 @@ Eastern Mansi
 
 ## Notes
 
-Glottolog uses the name **East Mansi** for this dialect and places it under Central Mansi. Russian sources commonly use **Eastern Mansi** or **Konda dialect**.
+Glottolog uses the name East Mansi for this dialect and places it under Central Mansi. Russian-language sources commonly use Eastern Mansi or Konda dialect.
 
-The name **Karym** also appears in descriptions of the eastern Mansi area. It is associated with the Konda/Jukonda area in some sources, but Glottolog does not provide a separate Karym node, so it is not listed here as a separate coded variety.
+The name Karym also appears in descriptions of the eastern Mansi area. The 2024 Ob-Ugric Institute classification places Karym under Konda, while the Atlas mentions Karym among the locations associated with the Yukonda variety. Glottolog does not provide a separate Karym node, so it is not listed here as a separately coded variety.
 
-The available Eastern Mansi documentation is largely historical. The grammar describes a language form that was already no longer spoken as such by the beginning of the 21st century.
+The available documentation is largely historical. Forsberg's 2007 grammar describes Middle and Lower Konda forms based on early-20th-century collections and states that the language form documented there was no longer spoken as such by the beginning of the 21st century.
 
-The broader comparison of classification systems is provided on the main Mansi page.
+The sources differ in their descriptions of the final period of use. Forsberg's 2022 overview reports that no fluent East Mansi speakers remained after the end of the twentieth century. The Atlas of Indigenous Peoples tentatively places the deaths of the last Konda Mansi speakers in the early 21st century, possibly in 2018.
+
+The ELP entry currently labels Eastern Mansi as Severely Endangered and lists fewer than 500 native speakers. Its vitality bibliography cites Janhunen and Salminen (2000), so this figure should not be interpreted as a current speaker count.

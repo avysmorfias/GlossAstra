@@ -2,7 +2,7 @@
 
 > A constructed international auxiliary language created by L. L. Zamenhof and first published in 1887.
 
-This page is a curated collection of resources for learning, using and exploring Esperanto, including language references, educational materials, literature, media, digital tools and communities.
+This page brings together resources for learning, using and exploring Esperanto, including reference works, educational materials, literature, media, digital tools and communities.
 
 ## Identification
 
@@ -12,7 +12,7 @@ This page is a curated collection of resources for learning, using and exploring
 | ISO 639-1 | `eo` |
 | [ISO 639-3](https://iso639-3.sil.org/code/epo) | `epo` |
 | [Glottocode](https://glottolog.org/resource/languoid/id/espe1235) | `espe1235` |
-| First publication | 1887 |
+| First published | 1887 |
 
 ## Institutions & General Portals
 
@@ -216,10 +216,8 @@ This page is a curated collection of resources for learning, using and exploring
 
 ## Notes
 
-This page is a curated, non-exhaustive directory of resources related to Esperanto. It brings together established institutions, widely used reference works and learning platforms, specialized tools, cultural materials and selected community projects. The goal is to highlight useful and interesting resources rather than catalogue every existing Esperanto website, course, application, publication or online community.
+This is a curated, non-exhaustive directory. It highlights useful and interesting resources rather than attempting to list every Esperanto-related website, course, app, publication or community.
 
-Resources are grouped by their primary function and arranged according to their institutional relevance, scope, practical usefulness and significance to the Esperanto community. The order is editorial rather than a strict ranking.
+Resources are grouped by their main purpose. Their order is editorial, not a ranking. Where relevant, descriptions distinguish official institutions, independent projects, commercial services and community-run resources.
 
-Official institutions and organizations are distinguished from independent projects, commercial services and community-run resources where relevant. Some entries represent specialized or smaller projects that are included for their particular value or contribution to Esperanto culture.
-
-Third-party resources remain subject to their own copyright, licences and terms of use. GlossAstra primarily catalogs and links to resources hosted by their respective publishers, institutions or projects rather than redistributing their contents. Availability, maintenance and supported features may change over time.
+Third-party resources remain subject to their own copyright, licenses and terms of use. Their availability and maintenance may change over time.

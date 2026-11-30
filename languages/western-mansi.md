@@ -1,6 +1,6 @@
 # Western Mansi
 
-> Western Mansi is the western dialect group of Mansi.
+> In the four-group dialect classification presented in the Ob-Ugric Institute's 2024 materials, Western Mansi is the western dialect group.
 
 For the broader classification of Mansi and a comparison of classification systems, see [Mansi](mansi.md).
 
@@ -51,6 +51,6 @@ Western Mansi
 
 Sources differ in how finely the Vagil variety is divided. Glottolog distinguishes North Vagil and South Vagil, while other sources may refer simply to Vagil or Vagil'sk.
 
-The Western Mansi dialect group is extinct, and the available corpus documentation is based largely on historical text materials.
+The Atlas of Indigenous Peoples reports that most Western Mansi dialects have disappeared and places the last Pelym speakers at the turn of the 20th and 21st centuries.
 
-The broader comparison of classification systems is provided on the main Mansi page.
+The Endangered Languages Project lists the broader Western Mansi entry as Dormant. This entry includes Pelym, Middle Loz'va, Lower Loz'va and Vagil'sk. ELP uses the term Dormant for languages with no known living fluent speakers and does not use Extinct as a vitality category. These source-specific descriptions should not be treated as identical assessments of every western variety.

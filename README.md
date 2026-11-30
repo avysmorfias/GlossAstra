@@ -1,79 +1,81 @@
 <h1 align="center">GlossAstra</h1>
 
-> A curated collection of resources for human languages, with a focus on lesser-resourced and hard-to-find materials.
+> A curated catalog of language resources, with particular attention to lesser-resourced languages and an interest in constructed languages, including international auxiliary languages.
 
-Useful language resources are often scattered across books, archives, websites, video platforms, GitHub repositories, community channels, and other places. GlossAstra brings information about these resources together in one catalog.
+Useful language resources are often scattered across books, archives, websites, video platforms, GitHub repositories, communities, and other places. GlossAstra brings information about these resources together in one catalog.
 
-The project includes many kinds of language-related materials: books and dictionaries, grammars and courses, audio and video recordings, corpora and datasets, software and digital tools, archives, websites, communities, and other useful projects and materials.
+The catalog covers many types of materials, from books, dictionaries, and courses to audio and video, research collections, software, digital tools, archives, websites, and community projects.
 
-GlossAstra focuses especially on languages whose resources are difficult to discover or are available in limited numbers, but it is not limited to them. The catalog is intended to grow gradually and is not an attempt to list every resource for every language.
+Particular attention is given to resources that are difficult to find, especially for lesser-resourced languages. Constructed languages are another area of interest. However, these interests do not limit the catalog: resources for languages of all kinds may be included.
 
-## Languages
+## Languages and varieties
 
-Languages are grouped by family where appropriate.
+Languages are grouped by language family where appropriate.
 
-### Uralic
+### Uralic languages
 
-#### Ob-Ugric
+#### Ob-Ugric languages
 
 - [Mansi](languages/mansi.md)
-  - [Northern Mansi](languages/northern-mansi.md)
-  - [Eastern Mansi](languages/eastern-mansi.md)
-  - [Western Mansi](languages/western-mansi.md)
-  - [Southern Mansi](languages/southern-mansi.md)
+    - [Northern Mansi](languages/northern-mansi.md)
+    - [Eastern Mansi](languages/eastern-mansi.md)
+    - [Western Mansi](languages/western-mansi.md)
+    - [Southern Mansi](languages/southern-mansi.md)
+        
 
 ### Constructed languages
 
 - [Esperanto](languages/esperanto.md)
+    
 
-More languages will be added over time.
+The hierarchy is used to organize the catalog and does not necessarily represent a single linguistic classification system.
 
-## What you can find
+The list is not exhaustive. More languages and varieties may be added as the catalog develops.
 
-GlossAstra may contain links or references to:
+## What You Can Find
 
-- books, dictionaries, grammars, and other texts
-- courses and learning materials
-- audio recordings, video lessons, lectures, and documentaries
-- corpora, datasets, and research materials
-- websites, online dictionaries, and databases
-- software, GitHub projects, language tools, and speech technology
-- digital libraries and archives
-- language organizations, communities, Telegram channels, forums, and other social media
-- other language-related materials, including community-created resources
+GlossAstra may include links and information about:
+- books, dictionaries, grammars, and other written materials;
+- courses and learning materials;
+- audio recordings, videos, lectures, and documentaries;
+- corpora, datasets, and research materials;
+- websites, online dictionaries, and databases;
+- software, GitHub projects, language tools, and speech technologies;
+- digital libraries and archives;
+- language organizations and communities, including Telegram channels, forums, and other social platforms;
+- other language-related projects and community-created resources.
 
 A resource does not have to be hosted on GitHub or be freely downloadable to be included.
 
-## Catalog, not a file repository
+## A Catalog, Not a File Repository
 
-GlossAstra primarily catalogs and links to resources hosted elsewhere. It is also an overview of what resources exist for a language.
+GlossAstra primarily catalogs resources and links to materials hosted elsewhere. It also provides an overview of available resources for each language.
 
-A resource may therefore be listed even when it is difficult to access, available only in print, behind a paywall, or no longer hosted at its original location. In such cases, GlossAstra may simply document that the resource exists and provide enough information to help locate it elsewhere.
+Some resources may be difficult to access, available only in print, behind a paywall, or no longer hosted at their original address. In such cases, GlossAstra may document their existence and provide enough information to help locate them elsewhere.
 
-GlossAstra does not redistribute copyrighted third-party materials unless their licenses explicitly allow redistribution.
+GlossAstra does not redistribute third-party materials unless they are in the public domain or their licenses or rights holders allow redistribution.
 
-Listing a resource does not imply ownership, endorsement, or permission to reuse it. Please refer to the original source for the resource's copyright, license, and terms of use.
+Listing a resource in the catalog does not imply ownership, endorsement, or permission to reuse it. Check the original source for copyright information, licenses, and terms of use.
 
 ## Contributing
 
-Contributions are welcome.
+Contributions of all kinds are welcome. Even small suggestions or corrections can be valuable.
 
 You can help by:
+- suggesting a language or resource that is not yet included;
+- correcting inaccurate or outdated information;
+- reporting broken links;
+- improving resource descriptions or categorization;
+- identifying duplicate entries or other issues.
 
-- adding a missing resource or language
-- correcting inaccurate information
-- reporting broken or outdated links
-- improving descriptions or categorization
-- pointing out duplicates or other problems
+You do not need to be a professional linguist or have programming experience to contribute.
 
-You do not need to be a programmer to contribute. Suggestions and corrections can also be submitted through GitHub Issues.
+Suggestions and corrections can be submitted through GitHub Issues. See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines and our [Code of Conduct](CODE_OF_CONDUCT.md), or [open an Issue](../../issues).
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines, or [open an issue](../../issues).
-
-GlossAstra is a growing catalog and may contain mistakes or incomplete information. Corrections and additional sources are welcome.
+As the catalog develops, some information may be incomplete or contain mistakes. Corrections and additional sources are welcome.
 
 ## License
 
-Unless otherwise stated, original content created for GlossAstra is licensed under the [Creative Commons Attribution 4.0 International license (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+Unless otherwise stated, original content in the GlossAstra repository is licensed under [CC BY 4.0](LICENSE).
 
-Third-party resources listed in GlossAstra are not covered by this license. Their copyright, licenses, and terms of use remain with their respective authors, publishers, organizations, or providers.
+Third-party resources listed in the catalog are not covered by this license. Their copyrights, licenses, and terms of use remain with their respective authors, publishers, organizations, or providers.

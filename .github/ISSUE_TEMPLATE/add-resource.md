@@ -1,5 +1,4 @@
 ---
-
 name: Add a resource
 about: Suggest a resource for an existing language page
 ---
@@ -8,7 +7,7 @@ about: Suggest a resource for an existing language page
 
 **Name:**
 
-**URL:**
+**URL (if available):**
 
 ## Language
 
@@ -26,7 +25,9 @@ Briefly describe the resource and what it provides.
 
 ## Source and verification
 
-Where did you find this resource, and is there an official, original, or otherwise reliable source that can be used to verify it?
+If available, provide an official, original, or otherwise reliable source that can help identify or verify the resource.
+
+If the URL above already provides enough information, there is no need to repeat it.
 
 ## Additional information
 

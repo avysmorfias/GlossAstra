@@ -1,7 +1,6 @@
 ---
-
-name: Add a language
-about: Suggest a language that is currently missing from GlossAstra
+name: Suggest a language
+about: Suggest a language that is not yet included in GlossAstra
 ---
 
 ## Language
@@ -18,13 +17,9 @@ Examples: Glottolog, ISO 639, an academic institution, language organization, or
 
 **Source:**
 
-## Suggested page
-
-Optional. If you have already checked the repository structure, suggest an appropriate page name or filename.
-
 ## Resources
 
-Optional. If you know useful resources that could be included for this language, list them here.
+Optional. If you know useful resources for this language, list them here.
 
 ## Additional information
 

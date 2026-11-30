@@ -1,49 +1,52 @@
-# GlossAstra Code of Conduct
-## Our Pledge
-We are committed to making GlossAstra a welcoming, respectful, and inclusive project for everyone who participates in good faith.
+# Code of Conduct
 
-We welcome contributions regardless of personal characteristics, background, nationality, language, religion, gender, sexual orientation, disability, age, level of experience, or other personal circumstances.
+## General principles
 
-Participation in GlossAstra should be based on mutual respect, constructive communication, and a shared interest in improving access to useful language resources.
-## Expected Behavior
-Examples of behavior that contribute to a positive community include:
-- treating other people with respect and kindness;
-- discussing ideas, sources, and classifications without attacking people;
-- respecting different experiences, opinions, and areas of expertise;
-- giving and accepting constructive feedback;
-- taking responsibility for mistakes and correcting them when appropriate;
-- helping keep discussions useful, relevant, and welcoming.
-## Unacceptable Behavior
-The following behavior is not acceptable in GlossAstra's community spaces:
-- harassment, threats, intimidation, or unwelcome personal attention;
-- insulting, degrading, or personally attacking other participants;
-- discriminatory or hateful behavior directed at individuals or groups;
-- publishing someone's private or personal information without permission;
-- deliberately disrupting discussions or repeatedly interfering with other participants' contributions;
-- submitting deliberately misleading information, fabricated sources, or deceptive material;
-- any other behavior that could reasonably be considered seriously inappropriate or harmful in the context of the project.
-## Reporting
-If you believe that someone has violated this Code of Conduct, please report it privately to the GlossAstra maintainers at:
+GlossAstra is an open project, and anyone is welcome to contribute to its development. Contributors are expected to communicate respectfully and approach submitted materials in good faith.
+
+People with different levels of experience and from different fields are welcome to contribute. You do not need to be a professional linguist or have formal training in linguistics to take part.
+
+## Communication and collaboration
+
+When participating in GlossAstra:
+
+- Treat other contributors with respect.
+- Discuss materials and suggestions on their merits, without personal attacks.
+- Offer constructive feedback and be open to discussing feedback on your own contributions.
+
+## Unacceptable behavior
+
+The following behavior is not acceptable in GlossAstra:
+
+- Insults, bullying, threats, intimidation, or harassment directed at other contributors.
+- Discriminatory remarks or hateful conduct directed at individuals or groups.
+- Sharing another person's personal information or private correspondence without their consent.
+- Spamming, deliberately disrupting discussions, or otherwise interfering with the work of the repository.
+- Deliberately submitting false information, fabricated sources, or other material intended to mislead.
+- Other actions that clearly disrupt the project or put its contributors at risk.
+
+## Reporting a concern
+
+If you experience or witness a violation of these rules, please contact me at:
+
 **[glossastra@proton.me](mailto:glossastra@proton.me)**
 
-Please do not use a public GitHub issue to report harassment, personal information, or other sensitive conduct concerns.
+Please do not post personal information or details of private disputes in public GitHub Issues. Use email for sensitive reports instead.
 
-Reports will be reviewed as promptly and fairly as reasonably possible. Information concerning a report will be handled privately and shared only when necessary to address the situation.
+I will review your message and do my best to understand the situation. It may take some time for me to respond.
+
 ## Enforcement
-GlossAstra maintainers may remove, edit, reject, or otherwise moderate contributions that violate this Code of Conduct.
 
-Depending on the circumstances, possible actions may include:
-1. a private reminder or correction;
-2. a warning;
-3. temporary restriction or removal from project spaces;
-4. permanent restriction or removal in serious or repeated cases.
+If these rules are violated, I may reject contributions, remove inappropriate content, close discussions, or block a user from interacting with my repositories on GitHub.
 
-The appropriate response depends on the circumstances and seriousness of the behavior. These measures are guidelines rather than a mandatory sequence.
+The action will depend on the circumstances and severity of the violation.
+
 ## Scope
-This Code of Conduct applies to participation in the GlossAstra repository and to any official GlossAstra community spaces or activities.
 
-It also applies when someone is officially representing GlossAstra in another public or online space.
+These rules apply to activity in the GlossAstra repository, including Issues, Pull Requests, and other discussions related to the project.
+
 ## Attribution
-This Code of Conduct is adapted from the [Contributor Covenant](https://www.contributor-covenant.org/), version 3.0.
 
-Contributor Covenant is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+This document is based on the [Contributor Covenant](https://www.contributor-covenant.org/), version 3.0, and adapted for GlossAstra.
+
+The Contributor Covenant is licensed under the [Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/).

@@ -1,6 +1,6 @@
 # Northern Mansi
 
-> Northern Mansi is the northern dialect group of Mansi. The Sosva dialect forms the basis of the modern literary Mansi language.
+> In the four-group dialect classification presented in the Ob-Ugric Institute's 2024 materials, Northern Mansi is the northern dialect group. The Sosva dialect forms the basis of the modern literary Mansi standard.
 
 For the broader classification of Mansi and a comparison of classification systems, see [Mansi](mansi.md).
 
@@ -265,10 +265,10 @@ Northern Mansi
 
 ## Notes
 
-Glottolog treats Sosva, Sygva, Ob and Upper Loz'va as dialects of Northern Mansi. Russian descriptions may place Sygva and Ob at a different level within the northern group. The broader comparison of classification systems is provided on the main Mansi page.
+Glottolog classifies Sosva, Sygva, Ob and Upper Loz'va as dialects of Northern Mansi. The Ob-Ugric Institute's 2024 description places Ob and Lyapin within the Sosva dialect. The sources therefore differ in the levels assigned to some northern varieties, including the Sygva/Lyapin terminology.
 
-The list prioritizes resources with direct relevance to Northern Mansi. General Mansi resources are included when they are important for the modern literary language or contain substantial Northern Mansi material.
+This page prioritizes resources directly related to Northern Mansi. General Mansi resources are included when they are important for the modern literary standard or contain substantial Northern Mansi material.
 
-GitHub repositories are listed as resources for language technology and research. A repository may contain source code or linguistic data rather than a ready-to-use application.
+Some GitHub repositories listed under Language Technology & Digital Tools provide source code or linguistic data rather than ready-to-use applications.
 
-The presence of a third-party book, corpus or dataset in this catalogue does not imply that its files may be freely redistributed. See the original source for copyright and licence conditions.
+Listing a third-party book, corpus or dataset in this catalog does not mean that its files may be freely redistributed. Check the original source for copyright, licensing and access conditions.
